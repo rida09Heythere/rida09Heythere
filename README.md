@@ -1,54 +1,27 @@
-Hi, I'm Rida Rafique 👋
+# Hi, I'm Rida 👋
 
-🎓 BSc Data Science Student
+Second-year B.Sc. Data Science student at SIES College, Nerul (Mumbai), building LLM-powered applications in Python.
+Looking for **AI Developer, Machine Learning and Data Science internships** (remote preferred).
 
-I'm passionate about Artificial Intelligence, Data Science, and building technology that solves real-world problems. I enjoy working with data, creating intelligent solutions, and developing projects that can positively impact people's lives.
+## What I'm working on
 
-🚀 Skills
+**[InsightIQ](https://github.com/rida09Heythere/InsightIQ)** (in progress)
+An AI data analytics assistant. It answers questions over PDFs using RAG (ChromaDB + Gemini embeddings) and uses a LangGraph workflow to turn CSV/Excel data into reports with evidence. Reports are delivered by email through n8n.
 
-- Python
-- SQL
-- Pandas
-- Power BI
-- Tableau
-- Microsoft Excel
-- Data Cleaning & Analysis
-- Data Visualization
-- Google Sheets API
+## Projects
 
-💡 Interests
+- **[ORCA Marine AI](https://github.com/rida09Heythere/orca-marine-member2)**: contributed to the AI agents and workflow backend (FastAPI, LangChain, LangGraph, GeoPandas)
+- **[Smart College Lab Management System](https://smart-lab-management-1.onrender.com/)**: Flask + MariaDB web app with admin and student portals, deployed on Render
+- **[Wellness & Anxiety Insight Assistant](https://public.tableau.com/app/profile/rida.rafique/viz/AnxietyBehaviourPatternDashboard/Anxietybehaviourpatterndashboard)**: Telegram survey bot, Pandas analysis, Tableau dashboard
 
-- Artificial Intelligence
-- Machine Learning
-- Data Science
-- Wellness Technology
-- Human-Centered AI
-- Social Impact Projects
+## Tech
 
-📌 Featured Project
+**AI / LLM:** RAG, LangGraph, LangChain, ChromaDB, Gemini API, prompt engineering
+**Languages:** Python, SQL, R, JavaScript
+**Data:** Pandas, NumPy, Matplotlib, Seaborn, Plotly, Tableau, Power BI, Excel
+**Backend & Tools:** FastAPI, Flask, Streamlit, n8n, MySQL, MariaDB, Git
 
-Wellness & Anxiety Insight Assistant
+## Contact
 
-A data-driven Telegram chatbot that collects wellness-related responses, performs analysis, and generates personalized recommendations based on user inputs.
-
-Key Features:
-
-- Data Collection through Telegram Bot
-- Google Sheets Integration
-- Exploratory Data Analysis (EDA)
-- Personalized Recommendation Engine
-- Male & Female User Support
-- Wellness & Anxiety Insights
-
-🌱 Currently Learning
-
-- Machine Learning
-- AI Applications
-- Advanced Data Analytics
-- Building End-to-End Data Science Projects
-
-📫 Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/rida-rafique-333145370/
-- GitHub: github.com/rida09Heythere
-- Email: ridarafique23@gmail.com
+📧 ridarafique23@gmail.com
+🔗 [LinkedIn](https://www.linkedin.com/in/rida-rafique-333145370)
